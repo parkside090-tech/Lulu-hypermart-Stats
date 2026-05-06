@@ -1,0 +1,101 @@
+Transaction_Date,Customer_Type,Branch_Location,Product_Category,Total_Sales_AED
+2026-03-23,Normal,Deira,Personal Care,2250.27
+2026-04-17,Member,International City,Fresh Food,803.28
+2026-02-21,Normal,Bur Dubai,Electronics,2441.75
+2026-02-17,Member,Deira,Electronics,156.12
+2026-03-04,Member,Al Qusais,Personal Care,199.39
+2026-04-14,Normal,Al Qusais,Personal Care,972.44
+2026-03-16,Normal,Sonapur,Electronics,338.03
+2026-02-12,Member,Deira,Electronics,1809.38
+2026-03-21,Normal,Bur Dubai,Groceries,2057.88
+2026-04-25,Member,Sonapur,Personal Care,1254.87
+2026-04-14,Member,Deira,Electronics,1097.31
+2026-01-05,Normal,Bur Dubai,Groceries,67.01
+2026-02-12,Normal,Deira,Households,1464.42
+2026-02-10,Normal,Deira,Households,657.68
+2026-02-01,Member,Deira,Personal Care,1870.15
+2026-01-18,Member,International City,Electronics,1740.91
+2026-03-12,Normal,Deira,Personal Care,1168.95
+2026-02-26,Normal,International City,Electronics,1319.51
+2026-02-06,Normal,Sonapur,Households,944.61
+2026-03-08,Member,Deira,Personal Care,2127.41
+2026-01-07,Normal,Al Qusais,Personal Care,2056.81
+2026-04-16,Member,Deira,Households,1709.72
+2026-01-09,Member,Sonapur,Fresh Food,2288.93
+2026-04-28,Normal,Al Qusais,Households,731.8
+2026-04-09,Member,Deira,Households,1335.2
+2026-02-25,Normal,Al Qusais,Personal Care,2059.57
+2026-03-10,Normal,Al Qusais,Groceries,1044.18
+2026-02-07,Normal,Deira,Personal Care,661.23
+2026-03-14,Member,Al Qusais,Electronics,2312.74
+2026-02-26,Normal,Sonapur,Fresh Food,121.96
+2026-03-21,Member,Sonapur,Households,2149.03
+2026-03-22,Member,Al Qusais,Personal Care,349.76
+2026-04-29,Normal,Deira,Fresh Food,454.91
+2026-04-03,Member,International City,Fresh Food,264.14
+2026-02-06,Normal,Al Qusais,Electronics,1288.87
+2026-02-03,Member,Bur Dubai,Electronics,86.37
+2026-04-17,Member,International City,Groceries,2326.16
+2026-04-03,Normal,International City,Groceries,676.44
+2026-02-02,Normal,Deira,Groceries,457.58
+2026-04-16,Normal,International City,Groceries,1258.21
+2026-03-29,Normal,Sonapur,Fresh Food,2415.96
+2026-04-26,Normal,Deira,Electronics,1634.76
+2026-02-12,Normal,Deira,Fresh Food,249.89
+2026-04-07,Member,Sonapur,Groceries,1897.81
+2026-01-28,Member,Deira,Households,372.56
+2026-01-07,Member,Bur Dubai,Personal Care,1585.06
+2026-04-19,Normal,Sonapur,Households,321.2
+2026-04-06,Member,Sonapur,Personal Care,904.22
+2026-01-25,Normal,Bur Dubai,Electronics,2433.65
+2026-03-29,Member,Al Qusais,Electronics,1497.95
+2026-03-13,Member,Al Qusais,Groceries,1284.34
+2026-04-12,Normal,Bur Dubai,Personal Care,346.09
+2026-01-17,Normal,Bur Dubai,Personal Care,2363.04
+2026-01-05,Member,Deira,Fresh Food,1361.77
+2026-04-06,Normal,Bur Dubai,Personal Care,664.01
+2026-02-12,Member,Deira,Electronics,2450.25
+2026-04-17,Normal,Deira,Fresh Food,1324.92
+2026-01-12,Member,Al Qusais,Electronics,701.84
+2026-01-26,Member,Al Qusais,Households,2103.31
+2026-02-23,Normal,Deira,Electronics,237.3
+2026-02-12,Member,Sonapur,Electronics,245.86
+2026-02-28,Normal,Deira,Groceries,79.37
+2026-02-20,Member,Sonapur,Households,1133.54
+2026-01-03,Member,Bur Dubai,Personal Care,982.7
+2026-03-23,Member,Al Qusais,Electronics,1828.56
+2026-03-09,Member,Deira,Groceries,1391.9
+2026-01-28,Normal,Al Qusais,Households,1457.77
+2026-03-15,Normal,Sonapur,Personal Care,1456.83
+2026-01-09,Normal,Bur Dubai,Households,2435.78
+2026-01-29,Member,Sonapur,Households,712.01
+2026-02-26,Normal,Deira,Personal Care,1951.57
+2026-03-07,Member,Al Qusais,Electronics,669.93
+2026-02-04,Normal,Al Qusais,Fresh Food,362.79
+2026-01-11,Normal,Deira,Households,386.95
+2026-01-18,Member,International City,Electronics,638.45
+2026-02-03,Normal,International City,Electronics,860.83
+2026-03-16,Member,Deira,Fresh Food,929.24
+2026-04-03,Member,Sonapur,Personal Care,2045.16
+2026-03-08,Member,International City,Groceries,1965.93
+2026-02-17,Normal,International City,Personal Care,2068.67
+2026-02-22,Member,International City,Electronics,1138.85
+2026-03-22,Normal,Al Qusais,Fresh Food,44.74
+2026-01-18,Member,Sonapur,Households,628.58
+2026-01-28,Member,Sonapur,Electronics,2371.59
+2026-04-06,Normal,Al Qusais,Personal Care,387.23
+2026-04-17,Normal,Al Qusais,Groceries,1367.39
+2026-03-07,Normal,Deira,Groceries,2047.33
+2026-04-06,Member,International City,Personal Care,1084.89
+2026-02-04,Normal,Deira,Electronics,2163.79
+2026-03-12,Normal,Bur Dubai,Personal Care,982.11
+2026-01-30,Normal,Sonapur,Electronics,2493.08
+2026-03-01,Normal,Al Qusais,Households,1059.99
+2026-04-23,Normal,Al Qusais,Households,1787.01
+2026-03-31,Member,Sonapur,Groceries,2220.3
+2026-01-08,Member,International City,Households,1383.9
+2026-03-11,Normal,Al Qusais,Fresh Food,1234.1
+2026-01-06,Member,Deira,Groceries,428.19
+2026-02-17,Normal,Sonapur,Households,291.07
+2026-02-21,Member,International City,Groceries,88.05
+2026-03-16,Member,Sonapur,Households,1007.22
