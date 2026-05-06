@@ -1,0 +1,101 @@
+Transaction_Date,Customer_ID,Product_Category,Store_Location,Total_Sales_AED
+2024-01-27,CUST-1041,Groceries,Jumeirah,402.3
+2024-03-09,CUST-1046,Fashion,Deira,1745.92
+2024-03-21,CUST-1008,Fashion,Silicon Oasis,660.18
+2024-04-20,CUST-1001,Groceries,Silicon Oasis,533.35
+2024-02-07,CUST-1006,Groceries,Al Qusais,317.48
+2024-03-11,CUST-1025,Fashion,Silicon Oasis,116.42
+2024-04-01,CUST-1026,Fashion,Jumeirah,1199.85
+2024-01-18,CUST-1013,Electronics,Deira,1896.24
+2024-01-23,CUST-1001,Fashion,Silicon Oasis,276.51
+2024-03-20,CUST-1009,Fresh Food,Jumeirah,323.43
+2024-03-05,CUST-1020,Groceries,Jumeirah,512.88
+2024-02-26,CUST-1026,Groceries,Silicon Oasis,190.28
+2024-03-10,CUST-1040,Groceries,Al Barsha,88.43
+2024-01-27,CUST-1028,Fashion,Al Barsha,203.22
+2024-01-11,CUST-1041,Fresh Food,Al Barsha,737.7
+2024-03-02,CUST-1029,Electronics,Silicon Oasis,15727.55
+2024-01-20,CUST-1018,Fresh Food,Al Barsha,17.24
+2024-02-21,CUST-1016,Electronics,Deira,2473.14
+2024-03-18,CUST-1049,Fashion,Al Qusais,1020.15
+2024-01-08,CUST-1042,Home & Living,Deira,175.6
+2024-03-04,CUST-1041,Fashion,Al Barsha,504.6
+2024-01-14,CUST-1025,Groceries,Al Qusais,496.4
+2024-02-05,CUST-1045,Fresh Food,Al Qusais,701.15
+2024-04-25,CUST-1030,Fashion,Deira,1232.56
+2024-02-10,CUST-1023,Fresh Food,Al Qusais,393.84
+2024-02-23,CUST-1041,Electronics,Silicon Oasis,1054.22
+2024-04-26,CUST-1047,Fresh Food,Jumeirah,387.36
+2024-04-11,CUST-1022,Groceries,Deira,203.22
+2024-02-10,CUST-1008,Groceries,Silicon Oasis,413.16
+2024-01-30,CUST-1046,Home & Living,Jumeirah,1339.47
+2024-01-10,CUST-1046,Groceries,Al Qusais,141.13
+2024-01-10,CUST-1026,Fresh Food,Deira,303.36
+2024-01-25,CUST-1013,Home & Living,Al Qusais,414.1
+2024-03-15,CUST-1001,Electronics,Al Qusais,1417.88
+2024-04-24,CUST-1023,Home & Living,Silicon Oasis,1725.4
+2024-01-01,CUST-1027,Home & Living,Al Qusais,407.82
+2024-01-29,CUST-1047,Home & Living,Deira,982.15
+2024-02-08,CUST-1007,Fashion,Silicon Oasis,1855.16
+2024-04-24,CUST-1037,Fashion,Silicon Oasis,1337.3
+2024-02-11,CUST-1037,Home & Living,Deira,225.56
+2024-02-14,CUST-1049,Fresh Food,Al Barsha,94.77
+2024-03-24,CUST-1048,Fresh Food,Silicon Oasis,16.39
+2024-04-01,CUST-1002,Groceries,Al Qusais,163.77
+2024-03-24,CUST-1040,Groceries,Silicon Oasis,224.34
+2024-03-09,CUST-1014,Fashion,Silicon Oasis,1903.95
+2024-02-13,CUST-1004,Fashion,Deira,484.92
+2024-01-03,CUST-1030,Groceries,Al Barsha,445.83
+2024-01-10,CUST-1007,Electronics,Deira,979.64
+2024-01-14,CUST-1025,Fashion,Deira,489.3
+2024-03-18,CUST-1023,Fashion,Jumeirah,207.81
+2024-04-06,CUST-1025,Groceries,Al Barsha,728.65
+2024-04-15,CUST-1011,Fresh Food,Deira,165.86
+2024-03-27,CUST-1020,Home & Living,Jumeirah,576.09
+2024-04-09,CUST-1032,Electronics,Silicon Oasis,7091.75
+2024-04-13,CUST-1000,Groceries,Silicon Oasis,294.35
+2024-01-16,CUST-1007,Fresh Food,Al Qusais,274.8
+2024-02-05,CUST-1020,Fresh Food,Deira,728.95
+2024-01-29,CUST-1007,Fashion,Al Qusais,1657.96
+2024-02-12,CUST-1009,Electronics,Deira,3407.55
+2024-04-30,CUST-1024,Home & Living,Al Qusais,217.68
+2024-01-24,CUST-1029,Fresh Food,Silicon Oasis,393.84
+2024-02-11,CUST-1016,Fashion,Al Barsha,235.18
+2024-03-13,CUST-1014,Groceries,Al Qusais,204.32
+2024-04-08,CUST-1045,Fashion,Silicon Oasis,51.97
+2024-01-24,CUST-1024,Fashion,Silicon Oasis,1082.35
+2024-01-11,CUST-1041,Home & Living,Deira,1800.4
+2024-03-27,CUST-1000,Groceries,Deira,43.19
+2024-03-08,CUST-1037,Fashion,Al Qusais,984.42
+2024-03-25,CUST-1013,Groceries,Silicon Oasis,259.65
+2024-03-25,CUST-1045,Home & Living,Al Qusais,1325.85
+2024-01-08,CUST-1016,Groceries,Deira,90.25
+2024-03-04,CUST-1046,Fashion,Silicon Oasis,2064.05
+2024-03-01,CUST-1023,Groceries,Deira,123.0
+2024-04-26,CUST-1023,Groceries,Al Qusais,412.35
+2024-02-12,CUST-1048,Home & Living,Al Barsha,475.83
+2024-03-19,CUST-1031,Fresh Food,Al Qusais,347.5
+2024-02-01,CUST-1044,Fashion,Deira,1899.24
+2024-03-28,CUST-1030,Fresh Food,Jumeirah,147.52
+2024-02-11,CUST-1030,Groceries,Silicon Oasis,144.54
+2024-02-28,CUST-1042,Fresh Food,Silicon Oasis,323.88
+2024-03-27,CUST-1039,Fresh Food,Jumeirah,21.33
+2024-04-26,CUST-1020,Home & Living,Al Barsha,660.52
+2024-02-24,CUST-1001,Fresh Food,Al Barsha,29.65
+2024-01-28,CUST-1002,Home & Living,Al Barsha,976.44
+2024-03-12,CUST-1005,Home & Living,Al Qusais,949.3
+2024-02-02,CUST-1010,Groceries,Silicon Oasis,334.83
+2024-03-29,CUST-1032,Fresh Food,Jumeirah,49.75
+2024-01-28,CUST-1032,Fresh Food,Jumeirah,249.66
+2024-03-08,CUST-1023,Home & Living,Silicon Oasis,416.07
+2024-04-28,CUST-1028,Electronics,Jumeirah,5241.93
+2024-04-11,CUST-1036,Fashion,Al Qusais,691.78
+2024-03-10,CUST-1021,Fashion,Al Barsha,120.39
+2024-02-09,CUST-1049,Home & Living,Silicon Oasis,1252.84
+2024-01-13,CUST-1017,Home & Living,Al Qusais,58.27
+2024-01-27,CUST-1019,Home & Living,Jumeirah,328.28
+2024-01-26,CUST-1045,Groceries,Jumeirah,365.58
+2024-01-07,CUST-1046,Fashion,Jumeirah,698.52
+2024-01-02,CUST-1004,Electronics,Silicon Oasis,12042.2
+2024-03-11,CUST-1002,Fashion,Deira,973.92
+2024-03-27,CUST-1003,Home & Living,Al Qusais,788.12
